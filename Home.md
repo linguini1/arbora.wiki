@@ -1,5 +1,6 @@
 ## Getting Started
-Welcome to BLANKS wiki! <br>
+Welcome to Arbora wiki! <br>
+Research geared towards the environment <br>
 
 ## Installation
 * Install  [Python 3.10+](https://www.python.org/downloads/) on your os
