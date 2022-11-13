@@ -6,4 +6,5 @@ Welcome to BLANKS wiki! <br>
 * Install [Node](https://nodejs.org/en/download/) on your os
 
 ## Running Arbora
+* Enter the command ```npm start``` in terminal
 
