@@ -2,6 +2,8 @@
 Welcome to BLANKS wiki! <br>
 
 ## Installation
-* Make sure Python 3.10+ is [downloaded](https://www.python.org/downloads/) on your os
+* Install  [Python 3.10+](https://www.python.org/downloads/) on your os
+* Install [Node](https://nodejs.org/en/download/) on your os
 
-## Using BLANK
+## Running Arbora
+
